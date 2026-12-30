@@ -1,0 +1,541 @@
+@import 'tailwindcss';
+
+/* ------------------------------------------------------------------
+   APS Alpha design tokens
+
+   The palette is the company's own: the two blues of the APS mark, the
+   navy of the original site, and the orange of the container drawn
+   inside the logo, kept for the one action we want people to take.
+   The look borrows from the thing APS handles every day: steel boxes,
+   flat painted colour, corrugated door panels.
+------------------------------------------------------------------- */
+@theme {
+  --color-ink: #0a2238;
+  --color-navy: #0f2f4d;
+  --color-deep: #081b2d;
+  --color-cobalt: #155f98;
+  --color-blue: #1a7abb;
+  --color-sky: #13aade;
+  --color-aqua: #58bed3;
+  --color-mist: #b7cee1;
+  --color-frost: #e6edf4;
+  --color-steel: #eef2f6;
+  --color-haze: #f5f8fa;
+  --color-line: #d6dfe8;
+  --color-slate: #4e5861;
+  --color-pale: #93a1af;
+  --color-orange: #f0702f;
+
+  --font-sans: 'Archivo Variable', 'Alexandria Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-swift: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+:root {
+  /* utility strip + navigation bar */
+  --header-h: 7.5rem;
+}
+@media (min-width: 1024px) {
+  :root {
+    --header-h: 8rem;
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scrollbar-gutter: stable;
+  }
+
+  body {
+    background: #fff;
+    color: var(--color-slate);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  /* Arabic sets taller and never takes letter-spacing (it would break the joins). */
+  html[lang='ar'] body {
+    line-height: 1.9;
+  }
+  html[lang='ar'] * {
+    letter-spacing: 0 !important;
+  }
+
+  ::selection {
+    background: var(--color-cobalt);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  img {
+    max-width: 100%;
+  }
+
+  body.is-locked {
+    overflow: hidden;
+  }
+}
+
+@layer components {
+  /* Page gutter + max width */
+  .shell {
+    width: 100%;
+    max-width: 90rem;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 4rem);
+  }
+
+  .section {
+    padding-block: clamp(4rem, 8vw, 8rem);
+  }
+
+  /* ---- Type -------------------------------------------------------
+     One family. Headings use its wide cut, the way a shipping line
+     letters the side of a box; running text stays at normal width. */
+  .display {
+    color: var(--color-ink);
+    font-stretch: 116%;
+    font-weight: 620;
+    line-height: 1.04;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+  html[lang='ar'] .display {
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .display-2xl {
+    font-size: clamp(2.375rem, 5.1vw, 4.625rem);
+  }
+  .display-xl {
+    font-size: clamp(2.125rem, 4.5vw, 4.125rem);
+  }
+  .display-lg {
+    font-size: clamp(1.75rem, 3.2vw, 3rem);
+    line-height: 1.08;
+  }
+  .display-md {
+    font-size: clamp(1.25rem, 1.75vw, 1.625rem);
+    line-height: 1.16;
+    letter-spacing: -0.022em;
+  }
+  .display-sm {
+    font-size: clamp(1.0625rem, 1.2vw, 1.1875rem);
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+  }
+  html[lang='ar'] .display-2xl {
+    font-size: clamp(2rem, 4.3vw, 3.875rem);
+  }
+  html[lang='ar'] .display-xl {
+    font-size: clamp(1.875rem, 3.8vw, 3.5rem);
+  }
+  html[lang='ar'] .display-md,
+  html[lang='ar'] .display-sm {
+    line-height: 1.5;
+  }
+
+  /* opening statements: the reading size, one step up */
+  .statement {
+    color: var(--color-ink);
+    font-size: clamp(1.3125rem, 2.1vw, 1.9375rem);
+    font-weight: 450;
+    line-height: 1.32;
+    letter-spacing: -0.02em;
+    text-wrap: pretty;
+  }
+  html[lang='ar'] .statement {
+    font-size: clamp(1.25rem, 1.9vw, 1.75rem);
+    line-height: 1.75;
+  }
+
+  /* section name: a small tag with a seal-coloured square */
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    color: var(--color-cobalt);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  .tag::before {
+    content: '';
+    flex: none;
+    width: 0.5rem;
+    height: 0.5rem;
+    background: var(--color-orange);
+  }
+  .tag.on-dark {
+    color: rgb(255 255 255 / 0.82);
+  }
+
+  .lead {
+    font-size: clamp(1.125rem, 1.35vw, 1.25rem);
+    line-height: 1.55;
+    text-wrap: pretty;
+  }
+  html[lang='ar'] .lead {
+    line-height: 1.85;
+  }
+
+  .measure {
+    max-width: 60ch;
+  }
+
+  /* one corner for every photograph, panel and box */
+  .box {
+    border-radius: 1rem;
+  }
+
+  /* corrugated panel: light and shade across evenly spaced ribs */
+  .ribs {
+    background-image: linear-gradient(
+      90deg,
+      rgb(255 255 255 / 0.06) 0 40%,
+      rgb(0 0 0 / 0.09) 50% 90%,
+      rgb(255 255 255 / 0.06) 100%
+    );
+    background-size: 2.75rem 100%;
+  }
+
+  /* ---- Buttons ---------------------------------------------------- */
+  .btn {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.875rem;
+    min-height: 3.375rem;
+    padding-inline: 1.625rem;
+    border-radius: 999px;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color 0.4s var(--ease-expo), transform 0.4s var(--ease-expo);
+  }
+  .btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--btn-fill);
+    transform: translateY(101%);
+    transition: transform 0.55s var(--ease-expo);
+  }
+  .btn:hover::before,
+  .btn:focus-visible::before {
+    transform: translateY(0);
+  }
+  .btn:active {
+    transform: scale(0.98);
+  }
+  .btn:disabled {
+    opacity: 0.6;
+    cursor: progress;
+  }
+  /* with an arrow, the button ends in its own small plate */
+  .btn.has-icon {
+    justify-content: space-between;
+    padding-inline-end: 0.4375rem;
+  }
+  .btn-icon {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    background: rgb(10 34 56 / 0.14);
+    transition: background-color 0.4s;
+  }
+  .btn-icon svg {
+    transition: transform 0.5s var(--ease-expo);
+  }
+  .btn:hover .btn-icon svg {
+    transform: translate(2px, -2px);
+  }
+  [dir='rtl'] .btn-icon svg {
+    transform: scaleX(-1);
+  }
+  [dir='rtl'] .btn:hover .btn-icon svg {
+    transform: scaleX(-1) translate(2px, -2px);
+  }
+
+  .btn-orange {
+    background: var(--color-orange);
+    color: var(--color-ink);
+    --btn-fill: var(--color-ink);
+  }
+  .btn-orange:hover,
+  .btn-orange:focus-visible {
+    color: #fff;
+  }
+  .btn-orange:hover .btn-icon,
+  .btn-orange:focus-visible .btn-icon {
+    background: rgb(255 255 255 / 0.14);
+  }
+  .btn-navy {
+    background: var(--color-navy);
+    color: #fff;
+    --btn-fill: var(--color-cobalt);
+  }
+  .btn-navy .btn-icon {
+    background: rgb(255 255 255 / 0.12);
+  }
+  .btn-white {
+    background: #fff;
+    color: var(--color-ink);
+    --btn-fill: var(--color-orange);
+  }
+  .btn-glass {
+    box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.28);
+    background: rgb(255 255 255 / 0.14);
+    color: #fff;
+    backdrop-filter: blur(14px) saturate(1.3);
+    --btn-fill: #fff;
+  }
+  .btn-glass:hover,
+  .btn-glass:focus-visible {
+    color: var(--color-ink);
+  }
+  .btn-outline {
+    box-shadow: inset 0 0 0 1.5px var(--color-line);
+    color: var(--color-ink);
+    --btn-fill: var(--color-ink);
+  }
+  .btn-outline:hover,
+  .btn-outline:focus-visible {
+    color: #fff;
+  }
+  .btn-outline .btn-icon {
+    background: var(--color-steel);
+  }
+  .btn-outline:hover .btn-icon,
+  .btn-outline:focus-visible .btn-icon {
+    background: rgb(255 255 255 / 0.14);
+  }
+  .btn-compact {
+    min-height: 2.875rem;
+    padding-inline: 1.125rem;
+  }
+  .btn-compact.has-icon {
+    padding-inline-end: 0.3125rem;
+  }
+  .btn-compact .btn-icon {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+
+  /* Text link with a rule that redraws on hover */
+  .link-rule {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding-block: 0.25rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+  .link-rule::after {
+    content: '';
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    height: 2px;
+    background: currentColor;
+    transform-origin: right;
+  }
+  .link-rule:hover::after,
+  a:hover .link-rule::after,
+  a:focus-visible .link-rule::after {
+    animation: rule-redraw 0.9s var(--ease-expo);
+  }
+  @keyframes rule-redraw {
+    0% {
+      transform: scaleX(1);
+      transform-origin: right;
+    }
+    45% {
+      transform: scaleX(0);
+      transform-origin: right;
+    }
+    46% {
+      transform: scaleX(0);
+      transform-origin: left;
+    }
+    100% {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+  }
+
+  /* ---- Form fields ------------------------------------------------ */
+  .field {
+    display: block;
+  }
+  .field-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+  .field-input {
+    display: block;
+    width: 100%;
+    min-height: 3.25rem;
+    padding: 0.75rem 1rem;
+    border: 1.5px solid var(--color-line);
+    border-radius: 0.5rem;
+    background: #fff;
+    color: var(--color-ink);
+    font: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+  }
+  .field-input:hover {
+    border-color: var(--color-pale);
+  }
+  .field-input:focus {
+    outline: none;
+    border-color: var(--color-blue);
+    box-shadow: 0 0 0 4px rgb(26 122 187 / 0.16);
+  }
+  .field-input[aria-invalid='true'] {
+    border-color: #c2412d;
+  }
+  textarea.field-input {
+    min-height: 7.5rem;
+    resize: vertical;
+  }
+  select.field-input {
+    appearance: none;
+    padding-inline-end: 2.75rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%230a2238' stroke-width='1.75'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    cursor: pointer;
+  }
+  [dir='rtl'] select.field-input {
+    background-position: left 1rem center;
+  }
+
+  /* Long-form copy (service + article bodies) */
+  .prose-aps > * + * {
+    margin-top: 1.2em;
+  }
+  .prose-aps a {
+    color: var(--color-cobalt);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    overflow-wrap: anywhere;
+  }
+  .prose-aps a:hover {
+    color: var(--color-ink);
+  }
+  .prose-aps strong {
+    color: var(--color-ink);
+    font-weight: 650;
+  }
+}
+
+/* Image frame: `--wipe` is animated by GSAP to open the frame from its base. */
+.frame {
+  --wipe: 0%;
+  clip-path: inset(var(--wipe) 0 0 0);
+}
+.frame-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.frame-media[data-parallax] {
+  scale: 1.16;
+}
+
+/* Route transition */
+.page-enter-active {
+  transition: opacity 0.45s var(--ease-expo);
+}
+.page-leave-active {
+  transition: opacity 0.22s ease;
+}
+.page-enter-from,
+.page-leave-to {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* A second box standing behind a photograph, the way containers stand in a yard. */
+.stack {
+  position: relative;
+  padding-bottom: 2.25rem;
+  padding-inline-end: 2.25rem;
+}
+.stack-block {
+  position: absolute;
+  inset-inline-end: 0;
+  bottom: 0;
+  width: 56%;
+  height: 58%;
+  border-radius: 1rem;
+  background-color: var(--color-cobalt);
+}
+.stack > figure {
+  position: relative;
+}
+.stack.is-flipped {
+  padding-inline: 2.25rem 0;
+}
+.stack.is-flipped .stack-block {
+  inset-inline: 0 auto;
+}
+@media (min-width: 1024px) {
+  .stack {
+    padding-bottom: 3.25rem;
+    padding-inline-end: 3.25rem;
+  }
+  .stack.is-flipped {
+    padding-inline: 3.25rem 0;
+  }
+}
+
+/* small square plate that carries an icon */
+.plate {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.5rem;
+  background: var(--color-steel);
+  color: var(--color-cobalt);
+}

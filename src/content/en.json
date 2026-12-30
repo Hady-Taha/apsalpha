@@ -1,0 +1,627 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "header": {
+    "workingHours": "Working Hours : 24/7",
+    "langCurrent": "EN",
+    "langOptions": [
+      "English",
+      "Arabic"
+    ],
+    "directCallLabel": "Direct Call",
+    "phone": "+201222172323",
+    "emailLabel": "Email us",
+    "email": "info@apsalpha.com",
+    "quoteCta": "Get a quote",
+    "menu": [
+      {
+        "label": "HOME",
+        "href": "https://apsalpha.com/"
+      },
+      {
+        "label": "ABOUT US",
+        "href": "https://apsalpha.com/#about"
+      },
+      {
+        "label": "SERVICES",
+        "href": "https://apsalpha.com/services/"
+      },
+      {
+        "label": "News",
+        "href": "https://apsalpha.com/news/"
+      },
+      {
+        "label": "CONTACT",
+        "href": "https://apsalpha.com/contact/"
+      }
+    ],
+    "searchPlaceholder": "Type your search keyword"
+  },
+  "home": {
+    "hero": {
+      "title": "A.P.S Alpha",
+      "tagline": [
+        "Your #1 STORAGE SOLUTION",
+        "IN Ain-sokhna"
+      ],
+      "cta": "SEE SERVICES"
+    },
+    "about": {
+      "label": "About Us",
+      "title": "WE ARE A.P.S Alpha",
+      "paragraphs": [
+        "We are the next generation storage solutions offering comprehensive logistics services in Ain-Sokhna. Located at the 3rd sector of North-West Suez Gulf directly opposite to Sokhna Port, A.P.S Alpha provides cargo transportation, bonded and non-bonded storage and customised logistics services specifically tailored to our clients’ requirements.",
+        "Our unique location within the Suez Canal Economic Zone gives us the proximity leverage to handle cargo transiting and storage within the most active containers/cargo logistics park in the region. Less than 120 Kilometres from Cairo, A.P.S Alpha has seamless reach over Cairo’s 18 million consumers through a six-lane modern highway.",
+        "Being newly established, A.P.S Alpha is focused on offering market differentiators and added value logistics services that are above and beyond what is currently available in the market."
+      ],
+      "person": {
+        "name": "Mohamed Kamal",
+        "role": "GM & Partner"
+      }
+    },
+    "why": {
+      "title": "WHY CHOOSE US",
+      "items": [
+        {
+          "title": "24/7 support",
+          "text": "We offer real-time support through our direct contact line and website enquiry line."
+        },
+        {
+          "title": "On time delivery",
+          "text": "Our capable team ensures on-time service delivery and respects our clients’ target timeline."
+        },
+        {
+          "title": "global service",
+          "text": "We offer full-suite logistics packages including inland and overseas shipping capabilities."
+        }
+      ]
+    },
+    "quote": {
+      "label": "Quote",
+      "title": "Request a free quote",
+      "fields": {
+        "name": "Your name",
+        "email": "Email",
+        "phone": "Phone"
+      },
+      "options": [
+        "Bonded Cargo Storage",
+        "Non-Bonded Cargo Storage",
+        "Cargo Handling, Stuffing & De-Stuffing",
+        "Empty Containers Services",
+        "Cargo Clearance Services",
+        "Ocean Freight & Shipping Services",
+        "Land Freight & Trucking Services",
+        "Other Services"
+      ],
+      "submit": "Submit"
+    },
+    "statements": [
+      {
+        "title": "Our mission",
+        "text": "Our mission is to deliver a positive, reliable experience to each and every one of our clients while offering exceptional value in the marketplace and setting the standard for professionalism in the logistic solutions we provide. In addition to operating our business profitably, we strive to operate it responsibly both for our clients and our employees, for whom our goal is to provide a safe and secure work environment."
+      },
+      {
+        "title": "Our Vision",
+        "text": "Our aim is to act as an indispensable partner to our clients by helping them build and maximize sustainable competitive advantages. We do this by helping them get their products to market quickly, efficiently, and safely. In addition to our expertly crafted and reliably delivered logistics solutions, our clients can rest assured that every interaction will be driven by integrity and respect, the fundamental principles of our business."
+      }
+    ],
+    "faq": {
+      "label": "FAQS",
+      "title": "FREQUENTLY ASKED QUESTIONS",
+      "items": [
+        {
+          "q": "Why choose Us?",
+          "a": "We carefully consider our clients’ requirements and provide the most practical solution while being innovative and passionate about the work we do. We always come up with new ways to package smart logistics solutions, thanks to our capable team who work rigorously to deliver beyond our client’s expectations."
+        },
+        {
+          "q": "What is the Cost?",
+          "a": "At A.P.S Alpha we value the notion of repeat customers and we understand that they are the ones upon which a successful business will survive. We therefore strive to be as competitive as possible so that we could gain our clients’ trust over the long run. We will make sure that our proposed rates are either at par or in many cases better than what the market offers at any given time."
+        },
+        {
+          "q": "How long would it take?",
+          "a": "We always deliver on time: We genuinely understand the value of time in business and hence adhere to time and deliver all our logistics services on time to our customers. We usually set shorter and much stricter timeframes than what our clients ask, in that way we never miss a deadline!"
+        }
+      ]
+    }
+  },
+  "footer": {
+    "blurb": "We offer a host of logistics management services and supply chain solutions packaged to fit your requirements and meet your expectations",
+    "servicesTitle": "Services",
+    "services": [
+      {
+        "label": "Bonded & Non-Bonded Storage",
+        "slug": "bonded-storage"
+      },
+      {
+        "label": "Cargo Handling and Stuffing & De-Stuffing",
+        "slug": "cargo-handling-and-stuffing-de-stuffing"
+      },
+      {
+        "label": "Empty Containers Services",
+        "slug": "empty-containers"
+      },
+      {
+        "label": "Cargo Clearance Services",
+        "slug": "cargo-inspection"
+      },
+      {
+        "label": "Ocean Freight & Shipping Services",
+        "slug": "ocean-freight-shipping-services"
+      },
+      {
+        "label": "Land Freight & Trucking Services",
+        "slug": "land-freight-trucking-services"
+      }
+    ],
+    "contactTitle": "Contact Us",
+    "contact": [
+      {
+        "text": "Address: Plot(1-1/13-1)Egyptian Chinese Invesment Zone – Ain Sokhna",
+        "href": null
+      },
+      {
+        "text": "Mobile: +20 1222 17 2323",
+        "href": "tel:+201222172323"
+      },
+      {
+        "text": "Mobile: +20 1222 17 2424",
+        "href": "tel:+201222172424"
+      },
+      {
+        "text": "Email: info@apsalpha.com",
+        "href": null
+      }
+    ],
+    "copyright": "© Copyrights 2023 APS Alpha . All rights reserved."
+  },
+  "servicesPage": {
+    "label": "Services",
+    "title": "WE PROVIDE THE BEST SERVICES",
+    "breadcrumb": [
+      "Home",
+      "Services"
+    ],
+    "items": [
+      {
+        "slug": "bonded-storage",
+        "image": "service-storage",
+        "title": "Bonded & Non-Bonded Storage",
+        "excerpt": "As a logistics service provider, we are the value-added partner for customers all over Egypt. APS Alpha offer a practical alternative to costly port storage needs through our optimised bonded storage facility.",
+        "more": "Read More"
+      },
+      {
+        "slug": "cargo-handling-and-stuffing-de-stuffing",
+        "image": "service-handling",
+        "title": "Cargo Handling and Stuffing & De-Stuffing",
+        "excerpt": "Handling and storing bulk dry goods is critical in logistics and international trade, requiring expertise and specialized equipment to ensure safety and quality preservation.",
+        "more": "Read More"
+      },
+      {
+        "slug": "empty-containers",
+        "image": "service-empty-containers",
+        "title": "Empty Containers Services",
+        "excerpt": "Empty container handling and storage services are essential components of customs warehousing and logistics, and A.P.S Alpha excels in providing these critical services.",
+        "more": "Read More"
+      },
+      {
+        "slug": "cargo-inspection",
+        "image": "service-clearance",
+        "title": "Cargo Clearance Services",
+        "excerpt": "Customs inspection services for goods are vital in the import and export process, ensuring compliance with customs laws and regulations, facilitating smooth border crossings. A.P.S Alpha provides exceptional customs inspection services, ensuring compliance and expediting customs clearance for seamless international trade.",
+        "more": "Read More"
+      },
+      {
+        "slug": "ocean-freight-shipping-services",
+        "image": "service-ocean",
+        "title": "Ocean Freight & Shipping Services",
+        "excerpt": "A.P.S offers essential container repair services crucial for maintaining cargo transportation safety and sustainability in global trade operations.",
+        "more": "Read More"
+      },
+      {
+        "slug": "land-freight-trucking-services",
+        "image": "service-land",
+        "title": "Land Freight & Trucking Services",
+        "excerpt": "At Land Freight & Trucking Services, we offer dependable and efficient transportation solutions for your domestic and cross-border shipments.",
+        "more": "Read More"
+      }
+    ]
+  },
+  "services": {
+    "bonded-storage": {
+      "slug": "bonded-storage",
+      "image": "service-storage",
+      "title": "Bonded & Non-Bonded Storage",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "As a premier logistics service provider, we stand as the essential value-added partner for a diverse range of customers across Egypt. Our services go beyond mere transportation and logistics; we provide a cost-effective solution for businesses burdened by expensive port storage fees. Our strategically located and optimally managed bonded storage facility offers a practical, secure, and efficient alternative. This facility not only reduces storage costs but also enhances your supply chain efficiency by ensuring faster turnaround times and improved inventory management. Choose us to streamline your logistics requirements and elevate your operational capabilities."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Experienced Team: APS Alpha boasts a highly skilled team proficient in Storage, offering tailored solutions.",
+            "Spacious Facilities: With a 2000-square-meter open yard, APS Alpha excels in storage & handling various raw materials efficiently.",
+            "Comprehensive Services: Fire fighting System , robust security and cameras surveillance system.",
+            "Strategic Location: Situated in Plot No. 1 Egyptian Chinese Invesment Zone, Our prime location enables professional handling and storage services."
+          ]
+        }
+      ]
+    },
+    "cargo-handling-and-stuffing-de-stuffing": {
+      "slug": "cargo-handling-and-stuffing-de-stuffing",
+      "image": "service-handling",
+      "title": "Cargo Handling and Stuffing & De-Stuffing",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "Bulk and loose cargo handling and stuffing & De-stuffing"
+        },
+        {
+          "type": "p",
+          "text": "Handling bulk and loose dry goods is critical in logistics and international trade, requiring expertise and specialized equipment to ensure safety and quality preservation."
+        },
+        {
+          "type": "h",
+          "text": "Professional Containers Stuffing & Stripping"
+        },
+        {
+          "type": "p",
+          "text": "Cargo and goods prepared for shipment on pallets, in crates or in big bags, can be shipped by container in larger units. APS Alpha perfects loading and unloading of containers to the highest safety standards while maintains the efficiency required to meet our clients’ target timelines."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Experienced Team: APS Alpha boasts a highly skilled team proficient in logistics and bulk dry goods handling, offering tailored solutions.",
+            "Spacious Facilities: With a 2000-square-meter open yard, APS Alpha excels in handling various raw materials efficiently.",
+            "Comprehensive Services: Offering container handling, Fire fighting System & robust security and Cameras surveillance system, APS Alpha ensures cargo handling expertise.",
+            "Strategic Location: Situated in Plot No. 1 Egyptian Chinese Invesment Zone, Our prime location enables professional handling and storage services"
+          ]
+        }
+      ]
+    },
+    "empty-containers": {
+      "slug": "empty-containers",
+      "image": "service-empty-containers",
+      "title": "Empty Containers Services",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "APS Alpha offers an efficient and reliable empty containers service designed to streamline the logistics and transportation process for businesses. Our service includes the management, storage, and transport of empty containers, ensuring they are available when and where you need them. With our extensive network and expertise, APS Alpha provides seamless coordination, reducing turnaround times and enhancing operational efficiency. Whether for shipping, warehousing, or distribution, our empty containers service is tailored to meet your specific requirements, delivering cost-effective solutions with unmatched reliability and professionalism."
+        }
+      ]
+    },
+    "cargo-inspection": {
+      "slug": "cargo-inspection",
+      "image": "service-clearance",
+      "title": "Cargo Clearance Services",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Customs Clearance services for goods are vital in the import and export process, ensuring compliance with customs laws and regulations, facilitating smooth border crossings. A.P.S Alpha provides exceptional customs Clearance services, ensuring compliance and expediting customs clearance for seamless international trade."
+        }
+      ]
+    },
+    "ocean-freight-shipping-services": {
+      "slug": "ocean-freight-shipping-services",
+      "image": "service-ocean",
+      "title": "Ocean Freight & Shipping Services",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "At Ocean Freight & Shipping Services, we specialize in reliable and efficient global shipping solutions. our comprehensive services ensure your goods reach their destination safely and on time. We offer seamless customs clearance, and real-time tracking to keep you informed every step of the way. Our experienced allies, and competitive rates make us the preferred choice for all your international shipping needs"
+        }
+      ]
+    },
+    "land-freight-trucking-services": {
+      "slug": "land-freight-trucking-services",
+      "image": "service-land",
+      "title": "Land Freight & Trucking Services",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "At Land Freight & Trucking Services, we offer dependable and efficient transportation solutions for your domestic and cross-border shipments. Ensuring flexibility for any shipment size. With a vast network of routes and state-of-the-art tracking systems, we guarantee timely deliveries and complete transparency. Our dedicated allies are committed to providing exceptional service, competitive rates, and personalized solutions to meet your specific logistics needs. Trust us to keep your supply chain moving smoothly and efficiently."
+        }
+      ]
+    }
+  },
+  "newsPage": {
+    "label": "Blog",
+    "title": "News",
+    "breadcrumb": [
+      "Home",
+      "News"
+    ],
+    "posts": [
+      {
+        "slug": "about-suez-canal-economic-zone-sczone",
+        "image": "news-sczone",
+        "title": "About Suez Canal Economic Zone, (SCZONE)",
+        "date": "September 22, 2024",
+        "comments": "No Comments",
+        "excerpt": "A Unique Location, At The Heart Of The Global Trade Route Located around the main international maritime route “Suez Canal passageway”, which connects Europe, East and",
+        "more": "Read More »"
+      },
+      {
+        "slug": "about-dp-world-sokhna",
+        "image": "news-dpworld",
+        "title": "About DP World Sokhna",
+        "date": "November 14, 2019",
+        "comments": "No Comments",
+        "excerpt": "In 2008, Sokhna Port, which belongs to the economical jurisdiction of the Suez Canal joined the DP World family. This has positioned DP World as",
+        "more": "Read More »"
+      }
+    ]
+  },
+  "posts": {
+    "about-suez-canal-economic-zone-sczone": {
+      "slug": "about-suez-canal-economic-zone-sczone",
+      "image": "news-sczone",
+      "header": {
+        "label": "Latest Blog",
+        "title": "Blog Details",
+        "breadcrumb": [
+          "Home",
+          "Blog"
+        ]
+      },
+      "title": "About Suez Canal Economic Zone, (SCZONE)",
+      "dateLine": "September 22, 2024 - By :",
+      "author": "machzamy",
+      "body": [
+        {
+          "type": "p",
+          "segs": [
+            {
+              "text": "A Unique Location, At The Heart Of The Global Trade Route",
+              "strong": true
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segs": [
+            {
+              "text": "Located around the main international maritime route “Suez Canal passageway”, which connects Europe, East and North Africa via the Suez Canal with Asia passing through Arabian Gulf serving the majority of global trade, where:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            [
+              {
+                "text": "20% of the international container trade"
+              }
+            ],
+            [
+              {
+                "text": "10% of seaborne trade"
+              }
+            ],
+            [
+              {
+                "text": "18,000 ships passing through each year."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segs": [
+            {
+              "text": "SCZONE aims to be one of the main logistics hubs in the region, supported by a number of mega infrastructure projects, especially logistics projects, such as doubling the pathways of the Suez Canal to minimize passing time, cost of operation and attract more vessels and cargos."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segs": [
+            {
+              "text": "Ain Sokhna port is Egypt’s main gateway to the Gulf Cooperation Council (GCC), East Africa and Asia with an area of 23 Km²."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            [
+              {
+                "text": "The port location is Latitude 29°39’ North and Longitude 32°21’ East."
+              }
+            ],
+            [
+              {
+                "text": "Ultra-modern multi-purpose facility capable of handling large ships."
+              }
+            ],
+            [
+              {
+                "text": "Purpose-built for future needs, with a basin width and entrance of 680m with direct access from the Gulf of Suez; basin depth of 17m."
+              }
+            ],
+            [
+              {
+                "text": "Enhanced port automation and next generation container handling equipment."
+              }
+            ],
+            [
+              {
+                "text": "DP-World is the main operator for the 1st and 2nd basin."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "segs": [
+            {
+              "text": "https://sczone.eg/services/ain-sokhna-port/",
+              "href": "https://sczone.eg/services/ain-sokhna-port/"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segs": [
+            {
+              "text": "https://www.linkedin.com/company/sczoneegy/posts/",
+              "href": "https://www.linkedin.com/company/sczoneegy/posts/"
+            }
+          ]
+        }
+      ],
+      "share": [
+        {
+          "label": "Share",
+          "kind": "facebook"
+        },
+        {
+          "label": "Tweet",
+          "kind": "twitter"
+        },
+        {
+          "label": "Pinterest",
+          "kind": "pinterest"
+        }
+      ],
+      "sidebar": {
+        "searchPlaceholder": "Search",
+        "popularTitle": "Popular Posts",
+        "popular": [
+          {
+            "title": "About Suez Canal Economic Zone, (SCZONE)",
+            "slug": "about-suez-canal-economic-zone-sczone",
+            "date": "22 Sep 2024"
+          },
+          {
+            "title": "About DP World Sokhna",
+            "slug": "about-dp-world-sokhna",
+            "date": "14 Nov 2019"
+          }
+        ]
+      }
+    },
+    "about-dp-world-sokhna": {
+      "slug": "about-dp-world-sokhna",
+      "image": "news-dpworld",
+      "header": {
+        "label": "Latest Blog",
+        "title": "Blog Details",
+        "breadcrumb": [
+          "Home",
+          "Blog"
+        ]
+      },
+      "title": "About DP World Sokhna",
+      "dateLine": "November 14, 2019 - By :",
+      "author": "machzamy",
+      "body": [
+        {
+          "type": "p",
+          "segs": [
+            {
+              "text": "In 2008, Sokhna Port, which belongs to the economical jurisdiction of the Suez Canal joined the DP World family. This has positioned DP World as an important station on the map of the global ports network."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segs": [
+            {
+              "text": "The port is comprised of 3 basins with a holding capacity of 1.75 million TEUs, with unique capabilities of handling all kinds of solid and liquid shipments. It also offers an improved infrastructure, encompassing new facilities and services with the latest information technology and means of communication necessary to direct the surge of shipments in the most efficient way possible."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segs": [
+            {
+              "text": "Being close to the southern entrance of the Suez Canal, DP World Sokhna is also able to use its strategic geographic location in becoming a portal between Egypt, Asia, and East Africa. , this helped the Sokhna Port become one of the largest, strongest, and most efficient ports on the Red Sea; acting as the main gateway for trade in Egypt and makes an additional reason to support the effectiveness of its customer supply chain with competent management of containers and cargo shipments and more."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segs": [
+            {
+              "text": "https://www.dpworld.com/egypt/about-us",
+              "href": "https://www.dpworld.com/egypt/about-us"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "segs": [
+            {
+              "text": "https://www.linkedin.com/company/dp-world/about/",
+              "href": "https://www.linkedin.com/company/dp-world/about/"
+            }
+          ]
+        }
+      ],
+      "share": [
+        {
+          "label": "Share",
+          "kind": "facebook"
+        },
+        {
+          "label": "Tweet",
+          "kind": "twitter"
+        },
+        {
+          "label": "Pinterest",
+          "kind": "pinterest"
+        }
+      ],
+      "sidebar": {
+        "searchPlaceholder": "Search",
+        "popularTitle": "Popular Posts",
+        "popular": [
+          {
+            "title": "About Suez Canal Economic Zone, (SCZONE)",
+            "slug": "about-suez-canal-economic-zone-sczone",
+            "date": "22 Sep 2024"
+          },
+          {
+            "title": "About DP World Sokhna",
+            "slug": "about-dp-world-sokhna",
+            "date": "14 Nov 2019"
+          }
+        ]
+      }
+    }
+  },
+  "contactPage": {
+    "label": "Contact",
+    "title": "GET IN TOUCH with us for help",
+    "breadcrumb": [
+      "Home",
+      "Contact"
+    ],
+    "address": "Plot(1-1/13-1)Egyptian Chinese Invesment Zone - Ain Sokhna",
+    "phones": [
+      {
+        "text": "+20 1222 17 2323",
+        "href": "tel:+201222172323"
+      },
+      {
+        "text": "+20 1222 17 2424",
+        "href": "tel:+201222172424"
+      }
+    ],
+    "email": "info@apsalpha.com",
+    "form": {
+      "label": "Contact",
+      "title": "GET IN TOUCH",
+      "fields": {
+        "name": "Your name",
+        "email": "Your email",
+        "subject": "Subject",
+        "message": "Your message (optional)"
+      },
+      "submit": "Submit"
+    },
+    "mapSrc": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d433.3474429015405!2d32.3217859!3d29.668171!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1457b3e9d9d3b5e5%3A0x2d8c173d0f6c6fa6!2zQWxwaGEgc3RvcmFnZSAmIGxvZ2lzdGljcyDYp9mE2YHYpyDZhNmE2KrYrtiy2YrZhiDYp9mE2LnYp9mFINmIINin2YTYrNmF2LHZg9mKINmI2KfZhNiu2K_Zhdin2Kog2KfZhNmE2YjYrNmK2LPYqtmK2Kk!5e0!3m2!1sen!2seg!4v1723715418281!5m2!1sen!2seg"
+  }
+}
